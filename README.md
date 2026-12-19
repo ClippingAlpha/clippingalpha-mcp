@@ -1,5 +1,7 @@
 # ClippingAlpha MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-clippingalpha-clippingalpha-mcp-1b24e63b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-clippingalpha-clippingalpha-mcp-1b24e63b)
+
 The hosted [Model Context Protocol](https://modelcontextprotocol.io) server of [ClippingAlpha](https://clippingalpha.com). It lets an AI assistant find and read live paid creator campaigns (clipping, UGC, logo and music) from Content Rewards, Promote.fun, Clipster, Clipstake, Vyro and Evangelist, ranked by the Alpha Score.
 
 - Endpoint: `https://clippingalpha.com/mcp` (remote, Streamable HTTP)
